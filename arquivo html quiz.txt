@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz - A Tecnologia na Experiência do Cliente</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+    }
+    .question {
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .question h3 {
+      margin-bottom: 10px;
+      font-size: 1.1em;
+    }
+    .options label {
+      display: block;
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      border: 1px solid #ccc;
+      cursor: pointer;
+      transition: background 0.3s, border 0.3s;
+      font-size: 1em;
+    }
+    .options input {
+      margin-right: 8px;
+    }
+    .correct {
+      background: #e6f7e6 !important;
+      border-color: #28a745 !important;
+      color: #155724;
+    }
+    .incorrect {
+      background: #fbeaea !important;
+      border-color: #dc3545 !important;
+      color: #721c24;
+    }
+    button {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 8px;
+      background: #333;
+      color: #fff;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #555;
+    }
+    #result {
+      text-align: center;
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz: A Tecnologia na Experiência do Cliente (CX)</h1>
+    <form id="quizForm">
+      <!-- Questões -->
+      <div class="question">
+        <h3>1. O que a experiência do cliente (CX) abrange, indo além das estratégias de relacionamento tradicionais?</h3>
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> Apenas o atendimento pós-venda.</label>
+          <label><input type="radio" name="q1" value="b"> Todos os pontos de contato do cliente com a empresa.</label>
+          <label><input type="radio" name="q1" value="c"> Apenas a propaganda e marketing.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>2. Como a inteligência artificial (IA) contribui para o processo de compra do consumidor no varejo online?</h3>
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> Apenas oferecendo descontos.</label>
+          <label><input type="radio" name="q2" value="b"> Coletando dados e oferecendo conveniência e melhores opções.</label>
+          <label><input type="radio" name="q2" value="c"> Substituindo totalmente a presença humana.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>3. Quais são os dois principais vieses para compreender a experiência do cliente?</h3>
+        <div class="options">
+          <label><input type="radio" name="q3" value="a"> Valor percebido e jornada do cliente.</label>
+          <label><input type="radio" name="q3" value="b"> Marketing e propaganda.</label>
+          <label><input type="radio" name="q3" value="c"> Atendimento e logística.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>4. Segundo Hollebeek et al. (2019), qual é a primeira proposição de engajamento do cliente com tecnologias?</h3>
+        <div class="options">
+          <label><input type="radio" name="q4" value="a"> A adaptação tecnológica.</label>
+          <label><input type="radio" name="q4" value="b"> O controle sensato.</label>
+          <label><input type="radio" name="q4" value="c"> A segmentação de usuários.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>5. Cite três categorias de tecnologias digitais centrais no varejo online.</h3>
+        <div class="options">
+          <label><input type="radio" name="q5" value="a"> IoT, AR/VR/MR e Assistentes de voz/chatbots.</label>
+          <label><input type="radio" name="q5" value="b"> TV a cabo, jornais e rádio.</label>
+          <label><input type="radio" name="q5" value="c"> Apenas redes sociais.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>6. Como pistas diretas e indiretas influenciam a experiência do consumidor?</h3>
+        <div class="options">
+          <label><input type="radio" name="q6" value="a"> Não influenciam a experiência.</label>
+          <label><input type="radio" name="q6" value="b"> Criam percepções tangíveis e intangíveis em todas as fases da compra.</label>
+          <label><input type="radio" name="q6" value="c"> Apenas no momento da propaganda.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>7. Qual o principal desafio para os varejistas ao implementar IA?</h3>
+        <div class="options">
+          <label><input type="radio" name="q7" value="a"> Entender como os consumidores reconhecem e interagem com as ferramentas.</label>
+          <label><input type="radio" name="q7" value="b"> Aumentar preços.</label>
+          <label><input type="radio" name="q7" value="c"> Reduzir canais de atendimento.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>8. De que forma o big data/nuvem auxilia os profissionais de marketing?</h3>
+        <div class="options">
+          <label><input type="radio" name="q8" value="a"> Armazenando dados e transformando-os em estratégias acionáveis.</label>
+          <label><input type="radio" name="q8" value="b"> Criando propagandas impressas.</label>
+          <label><input type="radio" name="q8" value="c"> Substituindo os consumidores.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>9. O que a jornada do cliente conceitualiza?</h3>
+        <div class="options">
+          <label><input type="radio" name="q9" value="a"> O caminho completo de interações do consumidor com a empresa.</label>
+          <label><input type="radio" name="q9" value="b"> Apenas o momento da compra.</label>
+          <label><input type="radio" name="q9" value="c"> Apenas o atendimento pós-venda.</label>
+        </div>
+      </div>
+      <div class="question">
+        <h3>10. Segundo Schmitt (1999), como é caracterizada a experiência do cliente?</h3>
+        <div class="options">
+          <label><input type="radio" name="q10" value="a"> Como experiências isoladas.</label>
+          <label><input type="radio" name="q10" value="b"> Como uma experiência holística envolvendo dimensões sensoriais, afetivas, cognitivas, físicas e sociais.</label>
+          <label><input type="radio" name="q10" value="c"> Como apenas uma questão de preço.</label>
+        </div>
+      </div>
+      <button type="button" onclick="checkAnswers()">Finalizar Quiz</button>
+      <button type="button" onclick="resetQuiz()">Reiniciar Quiz</button>
+    </form>
+    <div id="result"></div>
+  </div>
+
+  <script>
+    const correctAnswers = {
+      q1: 'b', q2: 'b', q3: 'a', q4: 'c', q5: 'a', q6: 'b', q7: 'a', q8: 'a', q9: 'a', q10: 'b'
+    };
+
+    function checkAnswers() {
+      let score = 0;
+      const form = document.forms['quizForm'];
+      for (let q in correctAnswers) {
+        const options = form[q];
+        for (let option of options) {
+          const label = option.parentElement;
+          label.classList.remove('correct', 'incorrect');
+          if (option.checked) {
+            if (option.value === correctAnswers[q]) {
+              label.classList.add('correct');
+              score++;
+            } else {
+              label.classList.add('incorrect');
+            }
+          }
+        }
+      }
+      document.getElementById('result').textContent = `Você acertou ${score} de 10 perguntas.`;
+    }
+
+    function resetQuiz() {
+      const form = document.forms['quizForm'];
+      form.reset();
+      const labels = document.querySelectorAll('.options label');
+      labels.forEach(label => label.classList.remove('correct','incorrect'));
+      document.getElementById('result').textContent = '';
+    }
+  </script>
+</body>
+</html>
